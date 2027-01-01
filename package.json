@@ -24,15 +24,14 @@
     "./lexicons": "./dist/lexicons.mjs"
   },
   "scripts": {
-    "build": "tsdown",
+    "build": "lex build --clear && tsdown",
     "check": "tsc",
     "test": "bun test",
     "fmt": "oxfmt",
     "fmt:check": "oxfmt --check",
     "lint": "oxlint",
     "lint:fix": "oxlint --fix",
-    "gen": "lex build --clear",
-    "postinstall": "bun gen"
+    "gen": "lex build --clear"
   },
   "dependencies": {
     "escape-html": "^1.0.3",
